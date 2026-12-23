@@ -17,6 +17,3 @@ ReCue-CD uses disagreement between scales to locate possible errors. It then reu
 
 We evaluate ReCue-CD on five benchmark datasets (LEVIR-CD, WHU-CD, GZ-CD, CDD, and SYSU-CD) using precision, recall, F1 score, and foreground IoU.
 
-## Availability
-
-This repository currently contains only the project overview. Source code and model weights are not publicly available.
